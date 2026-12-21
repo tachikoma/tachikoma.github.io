@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Termux on AI Engineering Notes</title>
+    <link>https://tachikoma.github.io/tags/termux/</link>
+    <description>Recent content in Termux on AI Engineering Notes</description>
+    <generator>Hugo</generator>
+    <language>ko-KR</language>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://tachikoma.github.io/tags/termux/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>자동매매 프로그램은 언제 종료되어야 하는가?</title>
+      <link>https://tachikoma.github.io/posts/cooperative-shutdown/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://tachikoma.github.io/posts/cooperative-shutdown/</guid>
+      <description>시간 기반 종료에서 작업 완료 기반 협력적 종료로 개선한 사례</description>
+    </item>
+  </channel>
+</rss>

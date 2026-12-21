@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko" dir="auto" data-theme="auto">
+
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Termux | AI Engineering Notes</title>
+<meta name="description" content="">
+<meta name="author" content="">
+<link rel="canonical" href="https://tachikoma.github.io/tags/termux/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.4dd9ec20b1fb7f9341e4487bbcda5684d35e9156f4a4d068e2f3ea7d592b44d6.css" integrity="sha256-TdnsILH7f5NB5Eh7vNpWhNNekVb0pNBo4vPqfVkrRNY=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://tachikoma.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://tachikoma.github.io/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://tachikoma.github.io/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://tachikoma.github.io/apple-touch-icon.png">
+<meta name="theme-color" content="#2e2e33">
+<link rel="alternate" type="application/rss+xml" href="https://tachikoma.github.io/tags/termux/index.xml" title="rss">
+<link rel="alternate" hreflang="ko" href="https://tachikoma.github.io/tags/termux/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><meta property="og:url" content="https://tachikoma.github.io/tags/termux/">
+  <meta property="og:site_name" content="AI Engineering Notes">
+  <meta property="og:title" content="Termux">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Termux">
+
+</head>
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="https://tachikoma.github.io/" accesskey="h" title="AI Engineering Notes (Alt + H)">AI Engineering Notes</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="https://tachikoma.github.io/posts/" title="글 목록">
+                    <span>글 목록</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://tachikoma.github.io/tags/" title="태그">
+                    <span>태그</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main"> 
+<header class="page-header">
+  <h1>
+    Termux
+  </h1>
+</header>
+
+<article class="post-entry tag-entry"> 
+<figure class="entry-cover">
+        <img loading="eager" fetchpriority="high" decoding="async" src="https://tachikoma.github.io/images/cooperative-shutdown/cover.svg" alt="스마트폰 서버와 작업 완료를 표현한 협력적 종료 일러스트레이션">
+</figure>
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">자동매매 프로그램은 언제 종료되어야 하는가?
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>오래된 스마트폰을 서버로 활용하다 안드로이드 스마트폰에서 Termux와 Python을 이용해 자동매매 프로그램을 운영하고 있다. 백그라운드 프로세스가 종료되는 장애를 계기로, 필요한 일과를 마친 뒤 프로그램이 스스로 종료하도록 설계를 변경했다.
+시간 기반 종료의 함정 고정 종료 시각이 장 마감 후 신호 생성 시작 시각과 겹쳤다. 단순히 종료 시각을 늦추는 대신 작업 상태와 시간 조건을 함께 확인하도록 개선했다.
+작업 완료 기반 종료 마감 작업 시작 이후 모든 전략의 해당 거래일 배치 완료 기록을 확인한다. 미완료 배치는 허용된 생성 시간창 안에서 재시도한다. 완료되면 종료하고, 완료되지 않아도 종료 제한 시각에 도달하면 오류 로그를 남기고 종료한다. 조회 오류나 완료 기록 부재는 완료로 간주하지 않는다.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-12-21T00:00:00+00:00'>2026년 12월 21일</span>&nbsp;·&nbsp;<span>2 분</span></footer>
+  <a class="entry-link" aria-label="post link to 자동매매 프로그램은 언제 종료되어야 하는가?" href="https://tachikoma.github.io/posts/cooperative-shutdown/"></a>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="https://tachikoma.github.io/">AI Engineering Notes</a></span> · 
+
+    
+    
+    <span>
+        Powered by
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+            
+            if (!target) {
+                return;
+            }
+            e.preventDefault();
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                target.scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                target.scrollIntoView();
+            }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
+        }
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>
